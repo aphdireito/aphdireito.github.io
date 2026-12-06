@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.alexandrehubert.crosskart",
+      "sha256_cert_fingerprints": [
+        "68:38:49:AC:EC:1F:A1:83:6A:48:78:CD:20:4D:4C:B6:83:BB:A7:91:50:16:8F:C7:A5:1E:63:BA:06:4D:00:1B",
+        "19:2B:46:C0:02:B3:D2:E3:A2:B6:35:F2:1F:54:7C:AE:34:5E:EE:ED:CC:6B:E7:DE:1B:24:B5:2E:A6:89:92:28",
+        "D3:AD:04:8E:A3:05:83:99:70:07:74:17:91:73:8F:CD:80:4D:26:4E:C0:3D:39:A2:5D:C0:52:94:7B:F5:40:05"
+      ]
+    }
+  }
+]
